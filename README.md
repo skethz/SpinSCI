@@ -5,7 +5,7 @@ Official PyTorch implementation of **SpinSCI**, with training and evaluation cod
 By **Seungki Hong**, **Zhishuai Zhang**, and **Taekwang Jang**<br>
 ETH AI Center, ETH Zurich
 
-[![arXiv](https://img.shields.io/badge/arXiv-2611.11753-215CAF?logo=arxiv)](https://arxiv.org/abs/2611.11753)
+[![arXiv:2611.11753v2](https://img.shields.io/badge/arXiv-2611.11753v2-215CAF?logo=arxiv)](https://arxiv.org/abs/2611.11753v2)
 [![Code](https://img.shields.io/badge/Code-GitHub-215CAF?logo=github)](https://github.com/skethz/SpinSCI)
 [![Pretrained Models](https://img.shields.io/badge/Pretrained_Models-4_checkpoints-215CAF)](checkpoints/)
 [![Results](https://img.shields.io/badge/Results-Benchmarks-215CAF)](#results)
@@ -243,12 +243,13 @@ These checks exercise checkpoint compatibility, small reconstruction forwards, m
 
 ```bibtex
 @misc{hong2026spinsci,
-  title = {SpinSCI: Mask-Conditioned Spatial-Temporal Spin Transformer for Video Snapshot Compressive Imaging},
+  title = {{SpinSCI}: Mask-Conditioned Spatial-Temporal Spin Transformer for Video Snapshot Compressive Imaging},
   author = {Seungki Hong and Zhishuai Zhang and Taekwang Jang},
   year = {2026},
-  eprint = {2611.11753},
+  eprint = {2611.11753v2},
   archivePrefix = {arXiv},
   primaryClass = {cs.CV},
-  url = {https://arxiv.org/abs/2611.11753}
+  doi = {10.48550/arXiv.2611.11753},
+  url = {https://arxiv.org/abs/2611.11753v2}
 }
 ```
